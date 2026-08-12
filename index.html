@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Clase2</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<div class="contenedor">
+
+		<div class="contenido">
+			<p>Generador de Contraseñas</p>
+			<p id="contrasenha" class="contrasenha">Contraseña</p>
+			<div class="formulario">
+				<input type="number" name="tamanho" id="tamanho" class="tamanho">
+				<button type="submit" id="generar" class="generar">Generar</button>
+			</div>
+			<div class="checkbox-container">
+				<div class="checkbox">
+					<input type="checkbox" name="mayus" id="ck-mayus">
+					<p>Mayusculas</p>
+				</div>
+				<div class="checkbox">
+					<input type="checkbox" name="minus" id="ck-minus"> 
+					<p>Minusculas</p>
+				</div>
+				<div class="checkbox">
+					<input type="checkbox" name="num" id="ck-num"> 
+					<p>Numeros</p>
+				</div>
+				<div class="checkbox">
+					<input type="checkbox" name="simb" id="ck-simb"> 
+					<p>Simbolos</p>
+				</div>
+			</div>
+
+		</div>
+	</div>
+	
+	
+	<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+.contenedor{
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.contenido{
+	background: skyblue;
+	display: flex;
+	flex-direction: column;
+	border-radius: 10px;
+	padding: 20px;
+
+	justify-content: center;
+	align-items: center;
+
+	width: 40%;
+	height: 60%;
+}
+
+.contrasenha{
+	background: whitesmoke;
+	width: 80%;
+	height: 20px;
+
+	margin: auto;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	padding: 5px 10px 5px 10px;
+
+}
+
+.tamanho{
+	width: 50px;
+	height: 20px;
+}
+
+.generar{
+	width: 75px;
+	height: 30px;
+
+}
+
+.checkbox-container{
+	display: flex;
+	flex-direction: column;
+}
+
+.checkbox{
+	display: flex;
+}
+
